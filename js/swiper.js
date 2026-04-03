@@ -3,7 +3,7 @@ try {
     const swipers = document.querySelectorAll('.swiper');
     swipers.forEach((swiperElement) => {
       new Swiper(swiperElement, {
-        slidesPerView: 'auto',
+        slidesPerView: 2,
         loop: false,
         spaceBetween: 14,
       });
