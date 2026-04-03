@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0 maximum-scale=1.0, user-scalable=no">
+  <title>product</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preload stylesheet" href="css/style.css" as="style">
+  <link rel="preload stylesheet" href="css/mobile.css" as="style">
+  <link rel="preload stylesheet" href="css/global.css" as="style">
+  <link rel="preload stylesheet" href="css/text.css" as="style">
+</head>
+
+<body id="product">
+
+  <!-- Header -->
+  <header class="header header__line">
+    <!-- Left icon -->
+    <button class="header__left-icon" id="backBtn">
+      <img src="svg/go-back.svg" alt="go back icon">
+    </button>
+    <button href="" class="header__right-icon" id="openModal">
+          <img src="svg/burger.svg" alt="menu icon">
+        </button>
+  </header>
+
+  <!-- Content -->
+  <main>
+    <!-- Carousel -->
+    <section class="embla">
+      <div class="embla__container">
+        <div class="embla__slide">
+          <img src="images/products/02-kinche.png" alt="product" class="product__image">
+        </div>
+        <div class="embla__slide">
+          <img src="images/products/02-kinche.png" alt="product" class="product__image">
+        </div>
+        <div class="embla__slide">
+          <img src="images/products/02-kinche.png" alt="product" class="product__image">
+        </div>
+      </div>
+    </section>
+
+    <!-- Dots -->
+    <div class="embla__dots"></div>
+
+    <!-- Product name with Button -->
+    <section class="container product-name">
+      <h3>Scrambled Egg</h3>
+      <button>
+        <img src="svg/product-add-to-wl.svg" alt="Add to Wishlist" class="product-name__wl">
+      </button>
+    </section>
+
+    <!-- Rating -->
+    <section class="container rating">
+      <img src="svg/rating.svg" alt="Rating" class="rating__stars">
+      <span class="t12">(12)</span>
+    </section>
+
+    <!-- Price and Qounter -->
+    <section class="container price">
+      <h3 class="price__value">$10.99</h3>
+      <div class="qounter">
+        <button href="">
+          <img src="svg/minus.svg" alt="Minus" class="qounter__minus">
+        </button>
+        <span class="qounter__number t14">1</span>
+        <button href="">
+          <img src="svg/plus.svg" alt="Plus" class="qounter__plus">
+        </button>
+      </div>
+    </section>
+
+    <!-- Description -->
+    <section class="description container">
+      <h5 class="description__title">Description</h5>
+      <p class="t16 description__content">Scrambled egg with tomatoes, onions, and jalapenos served with bread. A delicious and hearty breakfast option that combines fresh ingredients with savory flavors.
+      </p>
+    </section>
+
+    <!-- Button -->
+    <section class="container">
+      <button href="" class="button">+ Add to cart</button>
+    </section>
+
+    <!-- Related Products -->
+    <section class="best-sellers">
+      <!-- Block Heading -->
+      <div class="block-heading container">
+        <h3>Related Products</h3>
+      </div>
+      <!-- Menu Items -->
+      <div class="swiper">
+        <!-- Additional required wrapper -->
+        <ul class="swiper-wrapper" id="relatedProductList">
+          <!-- Breakfast Items -->
+          <li class="swiper-slide" data-category="breakfast">
+            <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+              <a href="product.html?id=02-kinche&type=breakfast" class="block relative overflow-hidden bg-cover">
+                <img src="images/products/02-kinche.png" alt="Kinche" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+                  <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">Order Now</button>
+                </div>
+              </a>
+              <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+                <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+              </button>
+            </div>
+            <div class="mt-4 px-1">
+              <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Kinche</span>
+              <span class="block text-sm font-bold text-blue-600 mt-1">$9.99</span>
+            </div>
+          </li>
+          <li class="swiper-slide" data-category="breakfast">
+            <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+              <a href="product.html?id=03-chechebsa&type=breakfast" class="block relative overflow-hidden bg-cover">
+                <img src="images/products/03-chechebsa.jpg" alt="Chechebsa" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+                  <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">Order Now</button>
+                </div>
+              </a>
+              <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+                <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+              </button>
+            </div>
+            <div class="mt-4 px-1">
+              <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Chechebsa</span>
+              <span class="block text-sm font-bold text-blue-600 mt-1">$9.99</span>
+            </div>
+          </li>
+          <li class="swiper-slide" data-category="breakfast">
+            <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+              <a href="product.html?id=04-firfir&type=breakfast" class="block relative overflow-hidden bg-cover">
+                <img src="images/products/04-firfir.jpg" alt="Firfir" class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+                  <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">Order Now</button>
+                </div>
+              </a>
+              <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+                <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+              </button>
+            </div>
+            <div class="mt-4 px-1">
+              <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Firfir</span>
+              <span class="block text-sm font-bold text-blue-600 mt-1">$11.99</span>
+            </div>
+          </li>
+
+          <!-- Lunch Items -->
+          <li class="swiper-slide" data-category="lunch">
+            <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+              <a href="product.html?id=07-kitfo&type=lunch" class="block relative overflow-hidden bg-cover">
+                <img src="images/products/07-kitfo.jpg" alt="Kitfo" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+                  <button class="px-6 py-2 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95 text-sm">Order Now</button>
+                </div>
+              </a>
+              <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+                <img src="svg/shop-heart.svg" alt="" class="w-4 h-4">
+              </button>
+            </div>
+            <div class="mt-3 px-1">
+              <span class="block text-sm font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Kitfo</span>
+              <span class="block text-xs font-bold text-blue-600 mt-0.5">$17.99</span>
+            </div>
+          </li>
+          <li class="swiper-slide" data-category="lunch">
+            <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+              <a href="product.html?id=08-doro-wot&type=lunch" class="block relative overflow-hidden bg-cover">
+                <img src="images/products/08-doro-wot.jpg" alt="Doro Wot" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+                  <button class="px-6 py-2 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95 text-sm">Order Now</button>
+                </div>
+              </a>
+              <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+                <img src="svg/shop-heart.svg" alt="" class="w-4 h-4">
+              </button>
+            </div>
+            <div class="mt-3 px-1">
+              <span class="block text-sm font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Doro Wot</span>
+              <span class="block text-xs font-bold text-blue-600 mt-0.5">$16.99</span>
+            </div>
+          </li>
+          <li class="swiper-slide" data-category="lunch">
+            <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+              <a href="product.html?id=09-beef-tibs&type=lunch" class="block relative overflow-hidden bg-cover">
+                <img src="images/products/09-beef-tibs.jpg" alt="Beef Tibs" class="w-full h-48 object-cover transition-transform duration-300 group-hover:scale-110">
+                <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-4">
+                  <button class="px-6 py-2 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95 text-sm">Order Now</button>
+                </div>
+              </a>
+              <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+                <img src="svg/shop-heart.svg" alt="" class="w-4 h-4">
+              </button>
+            </div>
+            <div class="mt-3 px-1">
+              <span class="block text-sm font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Beef Tibs</span>
+              <span class="block text-xs font-bold text-blue-600 mt-0.5">$17.99</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews">
+      <!-- Reviews header -->
+      <div class="reviews-header container">
+        <h3>Customer Reviews (12)</h3>
+        <a href="reviews.html">
+          <img src="svg/view-all.svg" alt="View All" class="view-all">
+        </a>
+      </div>
+      <!-- Reviews list -->
+      <ul class="reviews-list">
+        <!-- Item -->
+        <li class="reviews-item">
+          <img src="https://george-fx.github.io/stephub/assets/users/01.jpg" alt="User" class="reviews-image">
+          <div class="reviews-content">
+            <!-- Author -->
+            <div class="reviews-author">
+              <h5 class="reviews-author-name">Sarah M.</h5>
+              <img src="svg/rating.svg" alt="Rating" class="reviews-rating">
+            </div>
+            <span class="reviews-date t10">5 Mar 2024</span>
+            <p class="t14 reviews-comment">Absolutely delicious! The scrambled eggs are cooked perfectly with fresh ingredients. Highly recommend for breakfast.
+            </p>
+          </div>
+        </li>
+        <!-- Item -->
+        <li class="reviews-item">
+          <img src="https://george-fx.github.io/stephub/assets/users/02.jpg" alt="User" class="reviews-image">
+          <div class="reviews-content">
+            <!-- Author -->
+            <div class="reviews-author">
+              <h5 class="reviews-author-name">James D.</h5>
+              <img src="svg/rating.svg" alt="Rating" class="reviews-rating">
+            </div>
+            <span class="reviews-date t10">2 Mar 2024</span>
+            <p class="t14 reviews-comment">Great portion size and the bread complements the dish perfectly. Will definitely order again!
+            </p>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+</body>
+
+<script src="https://unpkg.com/embla-carousel/embla-carousel.umd.js"></script>
+<script src="js/embla.js"></script>
+<script>
+  // Product database
+  const products = {
+    '01-scrambled-egg': {
+      name: 'Scrambled Egg',
+      price: '$10.99',
+      image: 'images/products/01-scrambled-egg.jpg',
+      description: 'Scrambled egg with tomatoes, onions, and jalapenos served with bread. A delicious and hearty breakfast option that combines fresh ingredients with savory flavors.',
+      category: 'breakfast'
+    },
+    '02-kinche': {
+      name: 'Kinche',
+      price: '$9.99',
+      image: 'images/products/02-kinche.png',
+      description: 'Traditional Ethiopian breakfast porridge made with finely ground wheat and spices. Served warm and comforting.',
+      category: 'breakfast'
+    },
+    '03-chechebsa': {
+      name: 'Chechebsa',
+      price: '$9.99',
+      image: 'images/products/03-chechebsa.png',
+      description: 'Torn injera mixed with butter, berbere spices, and sometimes cheese. A rich and flavorful breakfast dish.',
+      category: 'breakfast'
+    },
+    '04-firfir': {
+      name: 'Firfir',
+      price: '$11.99',
+      image: 'images/products/04-firfir.png',
+      description: 'Pieces of injera soaked in spiced butter and berbere seasoning. Simple yet deeply satisfying.',
+      category: 'breakfast'
+    },
+    '05-enkulal': {
+      name: 'Enkulal Be Sega',
+      price: '$13.99',
+      image: 'images/products/05-enkulal-be-sega.png',
+      description: 'Boiled eggs served with meat and traditional spices. A protein-rich breakfast option.',
+      category: 'breakfast'
+    },
+    '06-fetira': {
+      name: 'Fetira',
+      price: '$10.99',
+      image: 'images/products/fetira.jpeg',
+      description: 'Layered pastry bread served with butter and honey. Crispy on the outside, soft on the inside.',
+      category: 'breakfast'
+    },
+    '07-kitfo': {
+      name: 'Kitfo',
+      price: '$17.99',
+      image: 'images/products/07-kitfo.jpg',
+      description: 'Minced raw beef mixed with mitmita and butter. An Ethiopian delicacy best enjoyed with injera.',
+      category: 'lunch'
+    },
+    '08-doro-wot': {
+      name: 'Doro Wot',
+      price: '$16.99',
+      image: 'images/products/08-doro-wot.jpg',
+      description: 'Spicy chicken stew made with berbere spices, ginger, and garlic. Served with injera.',
+      category: 'lunch'
+    },
+    '09-beef-tibs': {
+      name: 'Beef Tibs',
+      price: '$17.99',
+      image: 'images/products/09-beef-tibs.jpg',
+      description: 'Sautéed beef cubes with vegetables and spices. A tender and flavorful main course.',
+      category: 'lunch'
+    },
+    '10-lamb-tibs': {
+      name: 'Lamb Tibs',
+      price: '$18.99',
+      image: 'images/products/Shekla Tibs - Ethiopian Food.jpeg',
+      description: 'Grilled lamb cubes with onions and traditional spices. Perfect for meat lovers.',
+      category: 'lunch'
+    },
+    '11-gomen': {
+      name: 'Gomen Be Siga',
+      price: '$16.99',
+      image: 'images/products/Gomen besiga.jpeg',
+      description: 'Collard greens sautéed with spices and accompanied by meat. A nutritious and satisfying dish.',
+      category: 'lunch'
+    },
+    '12-key-wot': {
+      name: 'Key Wot',
+      price: '$15.99',
+      image: 'images/products/Kai Wot.jpeg',
+      description: 'Spicy lamb stew with berbere spices and finely chopped onions. Rich and aromatic.',
+      category: 'lunch'
+    }
+  };
+
+  document.addEventListener('DOMContentLoaded', function() {
+    const backBtn = document.getElementById('backBtn');
+    if (backBtn) {
+      backBtn.addEventListener('click', function(e) {
+        e.preventDefault();
+        window.history.back();
+      });
+    }
+
+    // Load product based on ID
+    function loadProduct() {
+      const params = new URLSearchParams(window.location.search);
+      const productId = params.get('id');
+
+      if (productId && products[productId]) {
+        const product = products[productId];
+
+        // Update product name
+        const nameElement = document.querySelector('.product-name h3');
+        if (nameElement) nameElement.textContent = product.name;
+
+        // Update price
+        const priceElement = document.querySelector('.price__value');
+        if (priceElement) priceElement.textContent = product.price;
+
+        // Update description
+        const descElement = document.querySelector('.description__content');
+        if (descElement) descElement.textContent = product.description;
+
+        // Update carousel images
+        const slides = document.querySelectorAll('.embla__slide .product__image');
+        slides.forEach(slide => {
+          slide.src = product.image;
+          slide.alt = product.name;
+        });
+      }
+    }
+
+    // Filter related products based on category
+    function filterRelatedProducts() {
+      const params = new URLSearchParams(window.location.search);
+      const type = params.get('type');
+      const relatedProductList = document.getElementById('relatedProductList');
+
+      if (relatedProductList) {
+        const products = relatedProductList.querySelectorAll('li[data-category]');
+
+        if (type) {
+          // Filter products by category
+          products.forEach(product => {
+            if (product.getAttribute('data-category') === type) {
+              product.style.display = '';
+            } else {
+              product.style.display = 'none';
+            }
+          });
+        } else {
+          // Show all if no category specified
+          products.forEach(product => {
+            product.style.display = '';
+          });
+        }
+      }
+    }
+
+    loadProduct();
+    filterRelatedProducts();
+  });
+</script>
+
+</html>

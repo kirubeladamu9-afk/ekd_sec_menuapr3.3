@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0 maximum-scale=1.0, user-scalable=no">
+  <title>shop</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preload stylesheet" href="css/style.css" as="style">
+  <link rel="preload stylesheet" href="css/mobile.css" as="style">
+  <link rel="preload stylesheet" href="css/global.css" as="style">
+  <link rel="preload stylesheet" href="css/text.css" as="style">
+</head>
+
+<body id="shop">
+  <!-- Header -->
+  <header class="header">
+    <!-- Left icon -->
+    <a href="home.html" class="header__left-icon">
+      <img src="svg/go-back.svg" alt="go back icon">
+    </a>
+    <!-- Title -->
+    <h4 class="header__mdl-element" id="pageTitle">Shop</h4>
+  </header>
+
+  <!-- Content -->
+  <main>
+    <!-- Filter and Sort -->
+    <div class="filter-and-sort container">
+      <a href="filter.html" class="filter">
+        <img src="svg/filters.svg" alt="filters" class="filter__svg">
+      </a>
+      <a href="sorting.html" class="sort">
+        <img src="svg/sorting.svg" alt="filters" class="sort__svg">
+      </a>
+    </div>
+
+    <!-- Products -->
+    <ul class="grid grid-cols-2 gap-4 container px-4 pb-6" id="productList">
+      <!-- Item -->
+      <li data-category="breakfast">
+        <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <!-- Image Container -->
+          <a href="product.html?id=01-scrambled-egg&type=breakfast" class="block relative overflow-hidden bg-cover">
+            <img src="images/products/01-scrambled-egg.jpg" alt="Scrambled Egg"
+              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+              <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">
+                Order Now
+              </button>
+            </div>
+          </a>
+          <!-- Wishlist Button -->
+          <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+            <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+          </button>
+        </div>
+        <!-- Product Info -->
+        <div class="mt-4 px-1">
+          <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Scrambled Egg</span>
+          <span class="block text-sm font-bold text-blue-600 mt-1">$10.99</span>
+        </div>
+      </li>
+      <!-- Item -->
+      <li data-category="breakfast">
+        <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <!-- Image Container -->
+          <a href="product.html?id=02-kinche&type=breakfast" class="block relative overflow-hidden bg-cover">
+            <img src="images/products/02-kinche.png" alt="Kinche"
+              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+              <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">
+                Order Now
+              </button>
+            </div>
+          </a>
+          <!-- Wishlist Button -->
+          <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+            <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+          </button>
+        </div>
+        <!-- Product Info -->
+        <div class="mt-4 px-1">
+          <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Kinche</span>
+          <span class="block text-sm font-bold text-blue-600 mt-1">$9.99</span>
+        </div>
+      </li>
+      <!-- Item -->
+      <li data-category="breakfast">
+        <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <!-- Image Container -->
+          <a href="product.html?id=03-chechebsa&type=breakfast" class="block relative overflow-hidden bg-cover">
+            <img src="images/products/03-chechebsa.jpg" alt="Chechebsa"
+              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+              <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">
+                Order Now
+              </button>
+            </div>
+          </a>
+          <!-- Wishlist Button -->
+          <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+            <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+          </button>
+        </div>
+        <!-- Product Info -->
+        <div class="mt-4 px-1">
+          <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Chechebsa</span>
+          <span class="block text-sm font-bold text-blue-600 mt-1">$9.99</span>
+        </div>
+      </li>
+      <!-- Item -->
+      <li data-category="breakfast">
+        <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <!-- Image Container -->
+          <a href="product.html?id=04-firfir&type=breakfast" class="block relative overflow-hidden bg-cover">
+            <img src="images/products/04-firfir.jpg" alt="Firfir"
+              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+              <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">
+                Order Now
+              </button>
+            </div>
+          </a>
+          <!-- Wishlist Button -->
+          <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+            <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+          </button>
+        </div>
+        <!-- Product Info -->
+        <div class="mt-4 px-1">
+          <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Firfir</span>
+          <span class="block text-sm font-bold text-blue-600 mt-1">$11.99</span>
+        </div>
+      </li>
+      <!-- Item -->
+      <li data-category="breakfast">
+        <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <!-- Image Container -->
+          <a href="product.html?id=05-enkulal&type=breakfast" class="block relative overflow-hidden bg-cover">
+            <img src="images/products/05-enkulal.jpg" alt="Enkulal Be Sega"
+              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+              <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">
+                Order Now
+              </button>
+            </div>
+          </a>
+          <!-- Wishlist Button -->
+          <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+            <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+          </button>
+        </div>
+        <!-- Product Info -->
+        <div class="mt-4 px-1">
+          <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Enkulal Be Sega</span>
+          <span class="block text-sm font-bold text-blue-600 mt-1">$13.99</span>
+        </div>
+      </li>
+      <!-- Item -->
+      <li data-category="breakfast">
+        <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <!-- Image Container -->
+          <a href="product.html?id=06-fetira&type=breakfast" class="block relative overflow-hidden bg-cover">
+            <img src="images/products/06-fetira.jpg" alt="Fetira"
+              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+              <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">
+                Order Now
+              </button>
+            </div>
+          </a>
+          <!-- Wishlist Button -->
+          <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+            <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+          </button>
+        </div>
+        <!-- Product Info -->
+        <div class="mt-4 px-1">
+          <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Fetira</span>
+          <span class="block text-sm font-bold text-blue-600 mt-1">$10.99</span>
+        </div>
+      </li>
+      <!-- Item -->
+      <li data-category="lunch">
+        <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <!-- Image Container -->
+          <a href="product.html?id=07-kitfo&type=lunch" class="block relative overflow-hidden bg-cover">
+            <img src="images/products/07-kitfo.jpg" alt="Kitfo"
+              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+              <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">
+                Order Now
+              </button>
+            </div>
+          </a>
+          <!-- Wishlist Button -->
+          <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+            <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+          </button>
+        </div>
+        <!-- Product Info -->
+        <div class="mt-4 px-1">
+          <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Kitfo</span>
+          <span class="block text-sm font-bold text-blue-600 mt-1">$17.99</span>
+        </div>
+      </li>
+      <!-- Item -->
+      <li data-category="lunch">
+        <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <!-- Image Container -->
+          <a href="product.html?id=08-doro-wot&type=lunch" class="block relative overflow-hidden bg-cover">
+            <img src="images/products/08-doro-wot.jpg" alt="Doro Wot"
+              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+              <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">
+                Order Now
+              </button>
+            </div>
+          </a>
+          <!-- Wishlist Button -->
+          <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+            <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+          </button>
+        </div>
+        <!-- Product Info -->
+        <div class="mt-4 px-1">
+          <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Doro Wot</span>
+          <span class="block text-sm font-bold text-blue-600 mt-1">$16.99</span>
+        </div>
+      </li>
+      <!-- Item -->
+      <li data-category="lunch">
+        <div class="group relative bg-gradient-to-br from-blue-50 to-blue-100 rounded-2xl overflow-hidden shadow-md hover:shadow-2xl transition-all duration-300 transform hover:-translate-y-1">
+          <!-- Image Container -->
+          <a href="product.html?id=09-beef-tibs&type=lunch" class="block relative overflow-hidden bg-cover">
+            <img src="images/products/09-beef-tibs.jpg" alt="Beef Tibs"
+              class="w-full h-64 object-cover transition-transform duration-300 group-hover:scale-110">
+            <!-- Overlay -->
+            <div class="absolute inset-0 bg-gradient-to-t from-blue-900/80 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end justify-center pb-6">
+              <button class="px-8 py-2.5 bg-yellow-400 hover:bg-yellow-300 text-blue-900 font-bold rounded-lg shadow-lg transform transition-all duration-200 hover:scale-105 active:scale-95">
+                Order Now
+              </button>
+            </div>
+          </a>
+          <!-- Wishlist Button -->
+          <button class="absolute top-3 right-3 bg-white/90 hover:bg-white rounded-full p-2 shadow-md transition-all duration-200 hover:scale-110 z-10" aria-label="Add to wishlist">
+            <img src="svg/shop-heart.svg" alt="" class="w-5 h-5">
+          </button>
+        </div>
+        <!-- Product Info -->
+        <div class="mt-4 px-1">
+          <span class="block text-base font-semibold text-gray-800 group-hover:text-blue-600 transition-colors">Beef Tibs</span>
+          <span class="block text-sm font-bold text-blue-600 mt-1">$17.99</span>
+        </div>
+      </li>
+    </ul>
+
+  </main>
+
+</body>
+<script src="js/script.js"></script>
+<script>
+  // Filter products based on category query parameter
+  function filterProductsByCategory() {
+    const params = new URLSearchParams(window.location.search);
+    const type = params.get('type');
+    const pageTitle = document.getElementById('pageTitle');
+    const productList = document.getElementById('productList');
+    const products = productList.querySelectorAll('li[data-category]');
+
+    if (type) {
+      // Filter products by category
+      products.forEach(product => {
+        if (product.getAttribute('data-category') === type) {
+          product.style.display = '';
+        } else {
+          product.style.display = 'none';
+        }
+      });
+
+      // Update page title
+      if (type === 'breakfast') {
+        pageTitle.textContent = 'Breakfast';
+      } else if (type === 'lunch') {
+        pageTitle.textContent = 'Lunch / Dinner';
+      }
+    } else {
+      // Show all products if no category specified
+      products.forEach(product => {
+        product.style.display = '';
+      });
+    }
+  }
+
+  // Run filter when page loads
+  document.addEventListener('DOMContentLoaded', filterProductsByCategory);
+</script>
+
+</html>

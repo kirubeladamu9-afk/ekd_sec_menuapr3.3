@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0 maximum-scale=1.0, user-scalable=no">
+  <title>profile</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preload stylesheet" href="css/style.css" as="style">
+  <link rel="preload stylesheet" href="css/mobile.css" as="style">
+  <link rel="preload stylesheet" href="css/global.css" as="style">
+  <link rel="preload stylesheet" href="css/text.css" as="style">
+</head>
+
+<body id="profile">
+  <!-- Header -->
+  <header class="header header__line">
+    <!-- Left icon -->
+    <a href="/" class="header__left-icon">
+      <img src="images/ekd-logo.webp" alt="EKD Tech Logo" style="height: 67px; width: auto;">
+    </a>
+    <!-- Title -->
+    <h4 class="header__mdl-element">About Us</h4>
+    <button href="" class="header__right-icon" id="openModal">
+      <img src="svg/burger.svg" alt="menu icon">
+    </button>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- About Us -->
+    <section class="px-4 py-8 bg-gradient-to-br from-blue-50 to-indigo-50 rounded-lg mx-4 mt-6 mb-6">
+      <h2 class="text-2xl font-bold text-gray-900 mb-3">About Us</h2>
+      <p class="text-gray-600 leading-relaxed text-sm">Discover our story, mission, and the passion behind what we do. We're committed to delivering excellence and innovation in everything we create.</p>
+    </section>
+
+    <!-- Restaurant Gallery Portfolio -->
+    <div class="px-4 pb-6">
+      <h3 class="text-lg font-bold text-gray-900 mb-4">Our Restaurant</h3>
+
+      <!-- Gallery Grid -->
+      <div class="grid grid-cols-2 gap-3 mb-6">
+        <!-- Gallery Item 1 -->
+        <div class="relative h-40 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-200">
+          <img src="images/products/birthday123.jpg" alt="Restaurant ambiance" class="w-full h-full object-cover hover:scale-105 transition-transform duration-200">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent flex items-end">
+            <p class="text-white text-sm font-medium p-3">Elegant Dining</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 2 -->
+        <div class="relative h-40 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-200">
+          <img src="images/products/corporate.jpg" alt="Gourmet dish" class="w-full h-full object-cover hover:scale-105 transition-transform duration-200">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent flex items-end">
+            <p class="text-white text-sm font-medium p-3">Signature Dishes</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 3 -->
+        <div class="relative h-40 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-200">
+          <img src="images/products/fasting.jpg" alt="Restaurant interior" class="w-full h-full object-cover hover:scale-105 transition-transform duration-200">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent flex items-end">
+            <p class="text-white text-sm font-medium p-3">Interior Design</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 4 -->
+        <div class="relative h-40 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-200">
+          <img src="images/products/wedding (2).jpg" alt="Chef preparing food" class="w-full h-full object-cover hover:scale-105 transition-transform duration-200">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent flex items-end">
+            <p class="text-white text-sm font-medium p-3">Expert Chefs</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 5 -->
+        <div class="relative h-40 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-200">
+          <img src="images/products/wedding.jpg" alt="Fine dining plating" class="w-full h-full object-cover hover:scale-105 transition-transform duration-200">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent flex items-end">
+            <p class="text-white text-sm font-medium p-3">Plating Art</p>
+          </div>
+        </div>
+
+        <!-- Gallery Item 6 -->
+        <div class="relative h-40 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition-shadow duration-200">
+          <img src="images/products/weddng34.jpg" alt="Wine selection" class="w-full h-full object-cover hover:scale-105 transition-transform duration-200">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent flex items-end">
+            <p class="text-white text-sm font-medium p-3">Wine Cellar</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Coming Soon Modal -->
+  <div id="comingSoonModal" class="modal">
+    <div class="modal-content">
+      <span class="close-coming-soon">&times;</span>
+      <span class="line"></span>
+      <h2 class="title">Coming Soon</h2>
+      <p class="modal-description">We're working on bringing you an amazing checkout experience. Stay tuned!</p>
+    </div>
+  </div>
+
+  <!-- Модальное окно -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <span class="line"></span>
+      <h2 class="title">Contact us</h2>
+
+      <ul>
+        <!-- Item -->
+        <li class="contact-info">
+          <img src="/svg/map-pin.svg" alt="add to cart" class="contact-info__icon">
+          <div class="contact-info__text">
+            <span class="t14">27 Division St, New York,</span>
+            <span class="t14">NY 10002, USA</span>
+          </div>
+        </li>
+        <!-- Item -->
+        <li class="contact-info">
+          <img src="/svg/contact-mail.svg" alt="add to cart" class="contact-info__icon">
+          <div class="contact-info__text">
+            <span class="t14">stephubsale@mail.com</span>
+            <span class="t14">stephubsupport@mail.com</span>
+          </div>
+        </li>
+        <!-- Item -->
+        <li class="contact-info">
+          <img src="/svg/phone-call.svg" alt="add to cart" class="contact-info__icon">
+          <div class="contact-info__text">
+            <span class="t14">+17 123456789</span>
+            <span class="t14">+17 987654321</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <ul>
+      <li>
+        <a href="home.html">
+          <img src="svg/home.svg" alt="svg icon">
+        </a>
+      </li>
+      <li>
+        <a href="categories.html">
+          <img src="svg/search.svg" alt="svg icon">
+        </a>
+      </li>
+      <li>
+        <a href="order.html">
+          <img src="svg/bag-tab.svg" alt="svg icon">
+        </a>
+      </li>
+      <li>
+        <a href="wishlist.html">
+          <img src="svg/heart.svg" alt="svg icon">
+        </a>
+      </li>
+      <li>
+        <a href="profile.html">
+          <img src="svg/user-active.svg" alt="svg icon">
+        </a>
+      </li>
+    </ul>
+  </footer>
+
+</body>
+<script>
+
+  document.getElementById('openModal').onclick = function () {
+    document.getElementById('modal').style.display = 'block';
+  }
+
+
+  document.querySelector('.close').onclick = function () {
+    document.getElementById('modal').style.display = 'none';
+  }
+
+  // Coming Soon Modal - Show on all bag/order icons (both header and footer)
+  document.querySelectorAll('a[href="order.html"]').forEach(function(link) {
+    link.onclick = function (e) {
+      e.preventDefault();
+      document.getElementById('comingSoonModal').style.display = 'flex';
+    }
+  });
+
+  document.querySelector('.close-coming-soon').onclick = function () {
+    document.getElementById('comingSoonModal').style.display = 'none';
+  }
+
+  window.onclick = function (event) {
+    if (event.target == document.getElementById('modal')) {
+      document.getElementById('modal').style.display = 'none';
+    }
+    if (event.target == document.getElementById('comingSoonModal')) {
+      document.getElementById('comingSoonModal').style.display = 'none';
+    }
+  }
+</script>
+
+</html>

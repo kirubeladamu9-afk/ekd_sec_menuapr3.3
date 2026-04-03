@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0 maximum-scale=1.0, user-scalable=no">
+  <title>categories</title>
+  <link rel="preload stylesheet" href="css/style.css" as="style">
+  <link rel="preload stylesheet" href="css/mobile.css" as="style">
+  <link rel="preload stylesheet" href="css/global.css" as="style">
+  <link rel="preload stylesheet" href="css/text.css" as="style">
+</head>
+
+<body id="categories">
+
+  <!-- Header -->
+  <header class="header header__line">
+    <!-- Logo -->
+    <a href="/" class="header__left-icon">
+      <img src="images/ekd-logo.webp" alt="EKD Tech Logo" style="height: 67px; width: auto;">
+    </a>
+    <!-- Search -->
+    <button class="search">
+      <img src="svg/search-header.svg" alt="search">
+    </button>
+    <!-- Menu button -->
+    <button href="" class="header__right-icon" id="openModal">
+          <img src="svg/burger.svg" alt="menu icon">
+        </button>
+  </header>
+
+  <!-- Main -->
+  <main>
+    <!-- Menu Categories -->
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <button class="swiper-slide active">
+          <span class="t12">Breakfast</span>
+        </button>
+        <button class="swiper-slide">
+          <span class="t12">Lunch</span>
+        </button>
+        <button class="swiper-slide">
+          <span class="t12">Dinner</span>
+        </button>
+        <button class="swiper-slide">
+          <span class="t12">Appetizers</span>
+        </button>
+        <button class="swiper-slide">
+          <span class="t12">Drinks</span>
+        </button>
+        <button class="swiper-slide">
+          <span class="t12">Desserts</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menu Items -->
+    <ul class="categories">
+      <!-- Breakfast Items -->
+      <li class="category-item" data-category="breakfast">
+        <a href="shop.html?type=breakfast">
+          <img src="images/products/01-scrambled-egg.jpg" alt="Scrambled Egg">
+          <h4>Scrambled Egg</h4>
+        </a>
+      </li>
+      <li class="category-item" data-category="breakfast">
+        <a href="shop.html?type=breakfast">
+          <img src="images/products/02-kinche.png" alt="Kinche">
+          <h4>Kinche</h4>
+        </a>
+      </li>
+      <li class="category-item" data-category="breakfast">
+        <a href="shop.html?type=breakfast">
+          <img src="images/products/03-chechebsa.png" alt="Chechebsa">
+          <h4>Chechebsa</h4>
+        </a>
+      </li>
+      <li class="category-item" data-category="breakfast">
+        <a href="shop.html?type=breakfast">
+          <img src="images/products/04-firfir.png" alt="Firfir">
+          <h4>Firfir</h4>
+        </a>
+      </li>
+      <!-- Lunch Items -->
+      <li class="category-item" data-category="lunch">
+        <a href="shop.html?type=lunch">
+          <img src="images/products/07-kitfo.jpg" alt="Kitfo">
+          <h4>Kitfo</h4>
+        </a>
+      </li>
+      <li class="category-item" data-category="lunch">
+        <a href="shop.html?type=lunch">
+          <img src="images/products/08-doro-wot.jpg" alt="Doro Wot">
+          <h4>Doro Wot</h4>
+        </a>
+      </li>
+      <!-- Dinner Items -->
+      <li class="category-item" data-category="dinner">
+        <a href="shop.html?type=dinner">
+          <img src="images/products/Grilled Fish.jpeg" alt="Grilled Fish">
+          <h4>Grilled Fish</h4>
+        </a>
+      </li>
+      <li class="category-item" data-category="dinner">
+        <a href="shop.html?type=dinner">
+          <img src="images/products/Beef Stew.jpg" alt="Beef Stew">
+          <h4>Beef Stew</h4>
+        </a>
+      </li>
+      <!-- Appetizers Items -->
+      <li class="category-item" data-category="appetizers">
+        <a href="shop.html?type=appetizers">
+          <img src="images/products/sambusa.png" alt="Sambusas">
+          <h4>Sambusas</h4>
+        </a>
+      </li>
+      <li class="category-item" data-category="appetizers">
+        <a href="shop.html?type=appetizers">
+          <img src="images/products/shiro.jpeg" alt="Shiro">
+          <h4>Shiro</h4>
+        </a>
+      </li>
+      <!-- Drinks Items -->
+      <li class="category-item" data-category="drinks">
+        <a href="shop.html?type=drinks">
+          <img src="images/products/Buna with moya.jpeg" alt="Ethiopian Coffee">
+          <h4>Ethiopian Coffee</h4>
+        </a>
+      </li>
+      <li class="category-item" data-category="drinks">
+        <a href="shop.html?type=drinks">
+          <img src="images/products/Fresh Juice.jpeg" alt="Fresh Juice">
+          <h4>Fresh Juice</h4>
+        </a>
+      </li>
+      <!-- Desserts Items -->
+      <li class="category-item" data-category="desserts">
+        <a href="shop.html?type=desserts">
+          <img src="images/products/Chocolate Cake.jpeg" alt="Maaze">
+          <h4>chocolate Cake</h4>
+        </a>
+      </li>
+      <li class="category-item" data-category="desserts">
+        <a href="shop.html?type=desserts">
+          <img src="images/products/cheese Cake.jpeg" alt="Enjera Bread">
+          <h4>Cheese Cake</h4>
+        </a>
+      </li>
+    </ul>
+  </main>
+
+  <!-- Coming Soon Modal -->
+  <div id="comingSoonModal" class="modal">
+    <div class="modal-content">
+      <span class="close-coming-soon">&times;</span>
+      <span class="line"></span>
+      <h2 class="title">Coming Soon</h2>
+      <p class="modal-description">We're working on bringing you an amazing checkout experience. Stay tuned!</p>
+    </div>
+  </div>
+
+  <!-- Модальное окно -->
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <span class="line"></span>
+      <h2 class="title">Contact us</h2>
+
+      <ul>
+        <!-- Item -->
+        <li class="contact-info">
+          <img src="/svg/map-pin.svg" alt="add to cart" class="contact-info__icon">
+          <div class="contact-info__text">
+            <span class="t14">27 Division St, New York,</span>
+            <span class="t14">NY 10002, USA</span>
+          </div>
+        </li>
+        <!-- Item -->
+        <li class="contact-info">
+          <img src="/svg/contact-mail.svg" alt="add to cart" class="contact-info__icon">
+          <div class="contact-info__text">
+            <span class="t14">stephubsale@mail.com</span>
+            <span class="t14">stephubsupport@mail.com</span>
+          </div>
+        </li>
+        <!-- Item -->
+        <li class="contact-info">
+          <img src="/svg/phone-call.svg" alt="add to cart" class="contact-info__icon">
+          <div class="contact-info__text">
+            <span class="t14">+17 123456789</span>
+            <span class="t14">+17 987654321</span>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <ul>
+      <li>
+        <a href="home.html">
+          <img src="svg/home.svg" alt="svg icon" />
+        </a>
+      </li>
+      <li>
+        <a href="categories.html">
+          <img src="svg/search-active.svg" alt="svg icon" />
+        </a>
+      </li>
+      <li>
+        <a href="order.html">
+          <img src="svg/bag-tab.svg" alt="svg icon" />
+        </a>
+      </li>
+      <li>
+        <a href="wishlist.html">
+          <img src="svg/heart.svg" alt="svg icon" />
+        </a>
+      </li>
+      <li>
+        <a href="profile.html">
+          <img src="svg/user.svg" alt="svg icon" />
+        </a>
+      </li>
+    </ul>
+  </footer>
+
+</body>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="js/swiper.js"></script>
+<script>
+
+  // Category Tab Filtering
+  function filterByCategory(categoryName) {
+    const allItems = document.querySelectorAll('.category-item');
+    allItems.forEach(item => {
+      const itemCategory = item.getAttribute('data-category');
+      if (itemCategory === categoryName) {
+        item.style.display = 'block';
+        item.style.visibility = 'visible';
+      } else {
+        item.style.display = 'none';
+        item.style.visibility = 'hidden';
+      }
+    });
+  }
+
+  // Initialize - show breakfast by default
+  filterByCategory('breakfast');
+
+  // Use event delegation on the swiper wrapper
+  const swiperWrapper = document.querySelector('.swiper-wrapper');
+  if (swiperWrapper) {
+    swiperWrapper.addEventListener('click', function(e) {
+      // Check if the clicked element or its parent is a swiper-slide
+      let target = e.target.closest('.swiper-slide');
+      if (target) {
+        e.stopPropagation();
+
+        // Get the category name from the button text
+        const categoryName = target.textContent.trim().toLowerCase();
+
+        // Update active states
+        document.querySelectorAll('.swiper-slide').forEach(btn => {
+          btn.classList.remove('active');
+        });
+        target.classList.add('active');
+
+        // Filter items
+        filterByCategory(categoryName);
+      }
+    }, true);
+  }
+
+  document.getElementById('openModal').onclick = function () {
+    document.getElementById('modal').style.display = 'block';
+  }
+
+  document.querySelector('.close').onclick = function () {
+    document.getElementById('modal').style.display = 'none';
+  }
+
+  // Coming Soon Modal - Show on all bag/order icons (both header and footer)
+  document.querySelectorAll('a[href="order.html"]').forEach(function(link) {
+    link.onclick = function (e) {
+      e.preventDefault();
+      document.getElementById('comingSoonModal').style.display = 'flex';
+    }
+  });
+
+  document.querySelector('.close-coming-soon').onclick = function () {
+    document.getElementById('comingSoonModal').style.display = 'none';
+  }
+
+  window.onclick = function (event) {
+    if (event.target == document.getElementById('modal')) {
+      document.getElementById('modal').style.display = 'none';
+    }
+    if (event.target == document.getElementById('comingSoonModal')) {
+      document.getElementById('comingSoonModal').style.display = 'none';
+    }
+  }
+</script>
+
+</html>
